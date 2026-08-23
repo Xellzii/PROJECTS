@@ -11,5 +11,42 @@ body{
 #MainNav .navbar-brand{
      color: #EA1C2C;
      font-size: 2rem;
-     font-weight: 1000;
+}
+#MainNav  .nav-link{
+    color: white;
+}
+#MainNav .nav-link:hover{
+    color: #EA1C2C;
+}
+#headers span{
+    color: red;
+}
+#headers h1{
+    font-size: 2.5rem;
+    font-weight: 100;
+    letter-spacing: 0.3rem;
+}
+@media(max-width: 1100px){
+    #headers h1{
+        font-size: 2rem;
+    }
+}
+.blurb h2{
+    color: #EA1C2C;
+    font-weight: 100;
+    font-size: 2.5rem;
+}
+.blurb p{
+    color: #f498b8;
+    font-weight: 100;
+    font-size: 1.125rem;
+    line-height: 2rem;
+}
+
+.navbar.scrolled{
+    background: rgb(222, 192, 222);
+    transition: 300ms;
+}
+.navbar{
+    transition: 300ms;
 }
